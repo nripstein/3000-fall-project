@@ -1,6 +1,8 @@
 # Experiment 3: continuous prediction across a branch switch
 
-Run from the project root using the Experiment 1 Python dependencies.
+Run from the project root using Python 3.12.7 and the Experiment 1
+Python dependencies. The saved results and figure were regenerated with
+this environment.
 
     python -m experiment3.run --pilot
     python -m experiment3.run
