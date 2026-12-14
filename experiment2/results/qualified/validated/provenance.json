@@ -1,0 +1,10 @@
+{
+  "qualified_sweep": "../manifest.json",
+  "execution": "../execution_settings.json",
+  "qualified_targets": "../targets.csv",
+  "independent_audit": "../boundary_audit_details.json",
+  "coexistence_updates": "See event_source in events.csv and event_members.csv.",
+  "minima_source": "The verified sweep checkpoints. Supplemental audit fits are in ../boundary_audit_weak_fits.csv.",
+  "targets": 3009,
+  "events": 1752
+}

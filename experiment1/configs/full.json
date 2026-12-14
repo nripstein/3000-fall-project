@@ -1,0 +1,1 @@
+{"weights_percent": [50, 55, 60, 65, 70, 75, 80, 85, 90, 95, 99], "separations": [1, 2, 3, 4, 5, 6], "orders": 201, "nodes": 96, "audit_stride": 20, "refinement_depth": 3}

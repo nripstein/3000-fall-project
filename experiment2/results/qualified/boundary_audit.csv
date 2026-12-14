@@ -1,0 +1,55 @@
+target,w,mu,original_status,independent_status,original_transition_count,independent_transition_count,max_alpha_difference,max_normalized_jump_difference,weak_fit_checks_pass,agree,refined_orders,reasons,elapsed_seconds
+w761_mu2100,0.761,2.1,transition_detected,transition_detected,1,1,1.3322676295501878e-15,3.9496184101039944e-14,True,True,0,weak transition curvature,61.79036054099561
+w762_mu2100,0.762,2.1,transition_detected,transition_detected,1,1,0.0,0.0,True,True,0,"small jump, weak transition curvature",62.0479645000014
+w763_mu2100,0.763,2.1,unresolved,transition_detected,0,1,,,True,False,15,unresolved classification,64.12630495800113
+w780_mu2200,0.78,2.2,transition_detected,transition_detected,1,1,0.0,0.0,True,True,0,"small jump, weak transition curvature",64.22936904100061
+w781_mu2200,0.781,2.2,unresolved,transition_detected,0,1,,,True,False,15,unresolved classification,67.51045804200112
+w795_mu2300,0.795,2.3,transition_detected,transition_detected,1,1,0.0,0.0,True,True,0,"small jump, weak transition curvature",64.18488241700106
+w797_mu2300,0.797,2.3,unresolved,transition_detected,0,1,,,True,False,15,unresolved classification,68.7940792080044
+w808_mu2400,0.808,2.4,transition_detected,transition_detected,1,1,0.0,0.0,True,True,0,"small jump, weak transition curvature",66.14405425000587
+w809_mu2400,0.809,2.4,unresolved,transition_detected,0,1,,,True,False,15,unresolved classification,69.68156879200251
+w820_mu2500,0.82,2.5,transition_detected,transition_detected,1,1,2.7755575615628914e-16,5.1209037010835345e-15,True,True,0,"small jump, weak transition curvature",67.42397370899562
+w830_mu2600,0.83,2.6,transition_detected,transition_detected,1,1,4.6074255521944e-15,1.5154544286133387e-14,True,True,0,small jump,68.48555008400581
+w840_mu2700,0.84,2.7,transition_detected,transition_detected,1,1,0.0,0.0,True,True,0,"small jump, weak transition curvature",69.29264737499761
+w849_mu2800,0.849,2.8,transition_detected,transition_detected,1,1,0.0,0.0,True,True,0,"small jump, weak transition curvature",69.8345714169991
+w857_mu2900,0.857,2.9,unresolved,transition_detected,0,1,,,True,False,15,unresolved classification,74.31255899999815
+w863_mu3000,0.863,3.0,transition_detected,transition_detected,1,1,0.0,0.0,True,True,0,boundary flank,68.58183637500042
+w864_mu3000,0.864,3.0,no_transition_detected,transition_detected,0,1,,,True,False,15,boundary flank,71.62110425000719
+w865_mu3000,0.865,3.0,unresolved,transition_detected,0,1,,,True,False,15,"boundary flank, unresolved classification",72.24920045900217
+w866_mu3000,0.866,3.0,no_transition_detected,no_transition_detected,0,0,,,True,True,0,boundary flank,67.18618666699331
+w883_mu3300,0.883,3.3,unresolved,transition_detected,0,1,,,True,False,15,unresolved classification,76.28938533399196
+w884_mu3300,0.884,3.3,unresolved,transition_detected,0,1,,,True,False,15,unresolved classification,76.5485797500005
+w893_mu3500,0.893,3.5,unresolved,transition_detected,0,1,,,True,False,15,unresolved classification,75.8141101670044
+w894_mu3500,0.894,3.5,unresolved,transition_detected,0,1,,,True,False,15,unresolved classification,77.0802214580035
+w898_mu3600,0.898,3.6,unresolved,transition_detected,0,1,,,True,False,15,unresolved classification,76.86910295800772
+w905_mu3800,0.905,3.8,unresolved,transition_detected,0,1,,,True,False,15,unresolved classification,77.38499141599459
+w910_mu3900,0.91,3.9,unresolved,transition_detected,0,1,,,True,False,15,unresolved classification,77.6934317920095
+w912_mu4000,0.912,4.0,transition_detected,transition_detected,1,1,0.0,0.0,True,True,0,boundary flank,74.707238959003
+w913_mu4000,0.913,4.0,no_transition_detected,transition_detected,0,1,,,True,False,15,boundary flank,77.62221849999332
+w914_mu4000,0.914,4.0,unresolved,transition_detected,0,1,,,True,False,15,"boundary flank, unresolved classification",79.16689525000402
+w915_mu4000,0.915,4.0,no_transition_detected,no_transition_detected,0,0,,,True,True,0,boundary flank,73.46853704200475
+w920_mu4200,0.92,4.2,unresolved,transition_detected,0,1,,,True,False,15,unresolved classification,79.56895616700058
+w926_mu4400,0.926,4.4,unresolved,transition_detected,0,1,,,True,False,15,unresolved classification,82.37785162500222
+w928_mu4500,0.928,4.5,unresolved,transition_detected,0,1,,,True,False,15,unresolved classification,77.68342262500664
+w933_mu4700,0.933,4.7,unresolved,transition_detected,0,1,,,True,False,15,unresolved classification,82.22173566700076
+w935_mu4800,0.935,4.8,unresolved,transition_detected,0,1,,,True,False,15,unresolved classification,81.45810558300582
+w937_mu4900,0.937,4.9,unresolved,transition_detected,0,1,,,True,False,15,unresolved classification,81.93204104200413
+w938_mu5000,0.938,5.0,transition_detected,transition_detected,1,1,1.3322676295501878e-15,2.761679773755077e-14,True,True,0,boundary flank,78.99709495899151
+w939_mu5000,0.939,5.0,unresolved,transition_detected,0,1,,,True,False,15,"boundary flank, unresolved classification",82.339805333002
+w940_mu5000,0.94,5.0,no_transition_detected,no_transition_detected,0,0,,,True,True,0,boundary flank,76.17444720800268
+w942_mu5100,0.942,5.1,unresolved,transition_detected,0,1,,,True,False,15,unresolved classification,84.25388658299926
+w943_mu5200,0.943,5.2,unresolved,transition_detected,0,1,,,True,False,15,unresolved classification,83.43930920799903
+w945_mu5200,0.945,5.2,unresolved,transition_detected,0,1,,,True,False,30,unresolved classification,86.88420179199602
+w945_mu5300,0.945,5.3,unresolved,transition_detected,0,1,,,True,False,15,unresolved classification,84.10569916700479
+w946_mu5300,0.946,5.3,unresolved,transition_detected,0,1,,,True,False,15,unresolved classification,83.80900233400462
+w946_mu5400,0.946,5.4,unresolved,transition_detected,0,1,,,True,False,15,unresolved classification,82.61430137499701
+w947_mu5400,0.947,5.4,unresolved,transition_detected,0,1,,,True,False,15,unresolved classification,83.10508720899816
+w948_mu5500,0.948,5.5,unresolved,transition_detected,0,1,,,True,False,15,unresolved classification,81.53804695801227
+w950_mu5600,0.95,5.6,unresolved,transition_detected,0,1,,,True,False,15,unresolved classification,84.29779270901054
+w951_mu5700,0.951,5.7,unresolved,transition_detected,0,1,,,True,False,15,unresolved classification,84.65478941600304
+w952_mu5700,0.952,5.7,unresolved,transition_detected,0,1,,,True,False,15,unresolved classification,81.51065979099076
+w952_mu5800,0.952,5.8,unresolved,transition_detected,0,1,,,True,False,15,unresolved classification,81.20766954199644
+w954_mu5900,0.954,5.9,unresolved,transition_detected,0,1,,,True,False,15,unresolved classification,63.917828999998164
+w954_mu6000,0.954,6.0,transition_detected,transition_detected,1,1,0.0,0.0,True,True,0,boundary flank,62.401256124998326
+w955_mu6000,0.955,6.0,unresolved,transition_detected,0,1,,,True,False,15,"boundary flank, unresolved classification",63.15644912500284
+w956_mu6000,0.956,6.0,no_transition_detected,no_transition_detected,0,0,,,True,True,0,boundary flank,60.27562445800868

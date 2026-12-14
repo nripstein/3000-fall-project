@@ -1,0 +1,17 @@
+{
+  "started_at": "2026-12-11T15:25:57.106861-05:00",
+  "parallel_workers": 10,
+  "logical_cpus": 12,
+  "openblas_threads_per_worker": 1,
+  "command": "python -m experiment2.run full --output experiment2/results/qualified --jobs 10",
+  "audit_command": "python -m experiment2.boundary_audit experiment2/results/qualified --jobs 10",
+  "reused_archive_targets": 66,
+  "reused_pilot_targets": 24,
+  "shifted_audit_interior_orders": 400,
+  "shifted_audit_includes_endpoints": true,
+  "sweep_wall_seconds": 7154.96,
+  "sweep_cpu_seconds": 55752.31,
+  "independent_audit_wall_seconds": 438.95,
+  "independent_audit_cpu_seconds": 4005.11,
+  "audited_targets": 54
+}

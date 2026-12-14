@@ -1,0 +1,29 @@
+{
+  "screening_orders": 51,
+  "comparisons": [
+    {
+      "orders": 51,
+      "missed_unflagged": [],
+      "archived_crossings_bracketed": 32,
+      "archive_false_candidates": 0,
+      "promotions": 61,
+      "sum_seconds": 143.07651858097233
+    },
+    {
+      "orders": 101,
+      "missed_unflagged": [],
+      "archived_crossings_bracketed": 33,
+      "archive_false_candidates": 0,
+      "promotions": 58,
+      "sum_seconds": 336.8946564569778
+    }
+  ],
+  "pilot_full_seconds": 359.96816425003635,
+  "offset_missed": [],
+  "archive_expected_transitions": 36,
+  "pilot_status_counts": {
+    "transition_detected": 13,
+    "no_transition_detected": 11,
+    "unresolved": 0
+  }
+}
