@@ -1,0 +1,52 @@
+{
+  "panels": {
+    "base": {
+      "targets": 2550,
+      "detected": 1524,
+      "no_detection": 1026,
+      "bimodal_no_detection": 783,
+      "previously_detected": 1519,
+      "checked": 10
+    },
+    "refinement": {
+      "targets": 459,
+      "detected": 283,
+      "no_detection": 176,
+      "bimodal_no_detection": 176,
+      "previously_detected": 233,
+      "checked": 88
+    },
+    "supplemental": {
+      "targets": 6,
+      "detected": 1,
+      "no_detection": 5,
+      "bimodal_no_detection": 5,
+      "previously_detected": 0,
+      "checked": 6
+    }
+  },
+  "brackets": 48,
+  "python": "3.12.7",
+  "packages": {
+    "numpy": "2.4.6",
+    "scipy": "1.18.0",
+    "matplotlib": "3.10.9"
+  },
+  "input_sha256": {
+    "targets.csv": "29b71f3eff53c0ebe9118bea151262d0686f535630c978e908da1dbc51cf8720",
+    "events.csv": "c2d5cc3a30b34a2735d0af7e0da44f4f069188ec9b2d7bc1229d653db1a81b05",
+    "event_members.csv": "cde50a31849b27e37d4be0927ad91f9573f611018c5f4a193eecff67ca780bf9"
+  },
+  "source_sha256": {
+    "experiment1/run.py": "44cb84564b63ad9cf20571eefb4e38f01210a548e04ece3d0fa6aa2f2e25236a",
+    "experiment1/src/objective.py": "1976dd5587dcff56dd9018803a89619d3205aa41d28c5f51cb17abc3a0bbeac4",
+    "experiment1/src/search.py": "ff2be6886ddf9c18f8510de619f3a8ee9e76f8fbf8a8d9de11efbd74012f2d0c",
+    "experiment1/src/scan.py": "93f1a180f0e9e763764bfe629a9d4d5db1c530f31b0b4d639caeb3f6432c7878",
+    "experiment2/model.py": "327436032bea5c86ad00d80dbabd38b47da606e67937f2d98235ffc792fc2c20",
+    "experiment2/search.py": "f068ebbb60d7b07a384c44979a29879aeea794df4bbfcc0c2899fdef9f3f3cc4",
+    "experiment2/report.py": "a7d6d157506001a7c5357f730829008fc56f010499fab8ae37425a76b60964dc",
+    "experiment2/continuation.py": "1b8c0b860dde76e65cdec0b069d3a89b49e7483e9e7044a40ffc815d24fb431b",
+    "experiment2/direct_check.py": "72dc1dc5804a6c5929805f9787ef7aa00abccb9691a2e1f29d49fbad3bbd2613",
+    "experiment2/refine.py": "da856eec3824518da43656d8c0482c6d413898aa66f80d37b5feca99ade527ea"
+  }
+}
